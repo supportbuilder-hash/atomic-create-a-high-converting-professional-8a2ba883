@@ -1,0 +1,60 @@
+{
+  "brand": {
+    "name": "Great Canadian Landscaping",
+    "tagline": "Transforming Canadian yards into stunning outdoor living spaces",
+    "logoUrl": null
+  },
+  "navLinks": [
+    {
+      "key": "home",
+      "href": "/"
+    },
+    {
+      "key": "about",
+      "href": "#why-us"
+    },
+    {
+      "key": "services",
+      "href": "#services"
+    },
+    {
+      "key": "portfolio",
+      "href": "#portfolio"
+    },
+    {
+      "key": "reviews",
+      "href": "#reviews"
+    },
+    {
+      "key": "contact",
+      "href": "#contact"
+    }
+  ],
+  "primaryCta": {
+    "key": "primary",
+    "href": "/contact"
+  },
+  "footerColumns": [
+    {
+      "key": "company",
+      "links": [
+        { "key": "services", "href": "/services" },
+        { "key": "portfolio", "href": "/portfolio" },
+        { "key": "reviews", "href": "/reviews" }
+      ]
+    },
+    {
+      "key": "support",
+      "links": [
+        { "key": "contact", "href": "/contact" },
+        { "key": "privacy", "href": "/privacy-policy" }
+      ]
+    }
+  ],
+  "socialLinks": [],
+  "motion": {
+    "intensity": 6
+  },
+  "navbarVariant": "split",
+  "footerVariant": "columns"
+}

@@ -1,0 +1,629 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "services": "Servicios",
+    "portfolio": "Portafolio",
+    "reviews": "Reseñas",
+    "contact": "Contacto"
+  },
+  "cta": {
+    "primary": "Obtén una cotización gratis"
+  },
+  "footer": {
+    "tagline": "Transformando patios canadienses en espacios de vida exterior impresionantes",
+    "rights": "Todos los derechos reservados.",
+    "columns": {
+      "company": "Empresa",
+      "support": "Soporte"
+    },
+    "links": {
+      "services": "Servicios",
+      "portfolio": "Portafolio",
+      "reviews": "Reseñas",
+      "contact": "Contacto",
+      "privacy": "Privacidad"
+    }
+  },
+  "servicesPage": {
+    "header": {
+      "breadcrumbLabel": "Migas de pan",
+      "breadcrumbHome": "Inicio",
+      "breadcrumbCurrent": "Servicios",
+      "eyebrow": "Lo que hacemos",
+      "title": "Servicios de paisajismo diseñados para propiedades canadienses",
+      "subtitle": "Desde el primer boceto hasta el recorrido final, nuestros equipos diseñan, construyen y mantienen espacios exteriores que resisten cada estación.",
+      "imageAlt": "Patio trasero paisajístico con camino de piedra y canteros"
+    },
+    "overview": {
+      "eyebrow": "Nuestros pilares",
+      "title": "Tres disciplinas, un proyecto sin interrupciones",
+      "subtitle": "Cada trabajo cuenta con el mismo equipo interno, por lo que el diseño, la construcción y el mantenimiento se mantienen perfectamente sincronizados.",
+      "items": [
+        {
+          "icon": "design",
+          "title": "Design & Planning",
+          "description": "Site assessments, 3D concepts, and material boards that turn your ideas into a buildable plan."
+        },
+        {
+          "icon": "hardscape",
+          "title": "Hardscaping & Construction",
+          "description": "Patios, retaining walls, walkways, and outdoor structures built to withstand Canadian winters."
+        },
+        {
+          "icon": "maintenance",
+          "title": "Lawn Care & Maintenance",
+          "description": "Seasonal programs that keep lawns, beds, and hardscaping looking sharp year after year."
+        }
+      ]
+    },
+    "detail": {
+      "eyebrow": "Lista completa de servicios",
+      "title": "Cada oferta, en detalle",
+      "subtitle": "Combina y adapta servicios en un solo proyecto, o contáctanos para una mejora enfocada.",
+      "items": [
+        {
+          "icon": "design",
+          "title": "Landscape Design",
+          "description": "Custom concept plans tailored to your lot, climate zone, and how you actually use your yard.",
+          "features": [
+            "On-site consultation and measurements",
+            "3D renderings and material samples",
+            "Planting and drainage plans",
+            "Phased budget options"
+          ]
+        },
+        {
+          "icon": "hardscape",
+          "title": "Patios & Walkways",
+          "description": "Interlocking stone, natural flagstone, and paver surfaces designed for traffic and frost heave.",
+          "features": [
+            "Polymeric sand joint systems",
+            "Compacted gravel base engineered for freeze-thaw",
+            "Custom borders and inlay patterns",
+            "5-year workmanship warranty"
+          ]
+        },
+        {
+          "icon": "walls",
+          "title": "Retaining Walls",
+          "description": "Structural and decorative walls that manage grade changes and prevent erosion.",
+          "features": [
+            "Engineered drainage behind every wall",
+            "Segmental block, boulder, or timber options",
+            "Permit coordination where required",
+            "Built to local frost-depth code"
+          ]
+        },
+        {
+          "icon": "planting",
+          "title": "Garden & Planting",
+          "description": "Perennial beds, shrubs, and trees chosen for your soil, sun exposure, and hardiness zone.",
+          "features": [
+            "Native and low-maintenance species",
+            "Mulch and edging included",
+            "Seasonal colour rotation plans",
+            "One-year establishment guarantee"
+          ]
+        },
+        {
+          "icon": "irrigation",
+          "title": "Irrigation Systems",
+          "description": "Zoned sprinkler and drip systems that keep landscaping healthy without wasting water.",
+          "features": [
+            "Smart controllers with rain sensors",
+            "Zoned coverage for lawn vs. beds",
+            "Spring start-up and fall winterization",
+            "Leak detection checks"
+          ]
+        },
+        {
+          "icon": "maintenance",
+          "title": "Lawn Care & Maintenance",
+          "description": "Season-long programs covering mowing, fertilization, and hardscape upkeep.",
+          "features": [
+            "Weekly or bi-weekly mowing plans",
+            "Fertilization and weed control",
+            "Spring clean-up and fall leaf removal",
+            "Snow-season transition services"
+          ]
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Cómo funciona",
+      "title": "Nuestro proceso de proyecto",
+      "subtitle": "Un camino claro de cinco pasos desde la primera llamada hasta el patio terminado.",
+      "items": [
+        {
+          "title": "Initial Consultation",
+          "description": "We walk the property with you, discuss goals and budget, and take measurements on the spot."
+        },
+        {
+          "title": "Design Proposal",
+          "description": "You receive a concept plan, material options, and a firm quote before anything is scheduled."
+        },
+        {
+          "title": "Material Selection",
+          "description": "Choose stone, plants, and finishes in person at our supplier showroom or from samples on-site."
+        },
+        {
+          "title": "Construction",
+          "description": "Our crew executes the plan with daily site clean-up and regular progress updates."
+        },
+        {
+          "title": "Final Walkthrough",
+          "description": "We review every detail together, hand over care instructions, and register your warranty."
+        }
+      ]
+    },
+    "cta": {
+      "title": "¿Listo para comenzar tu proyecto?",
+      "subtitle": "Cuéntanos sobre tu patio y te prepararemos un diseño y cotización en días.",
+      "button": "Solicita tu cotización gratis"
+    }
+  },
+  "reviewsPage": {
+    "pageHeader": {
+      "eyebrow": "Reseñas de clientes",
+      "title": "Propietarios de toda la región confían en nuestros equipos",
+      "subtitle": "Comentarios reales de las familias y administradores de propiedades que han trabajado con The Great Canadian Landscaping Company en todo, desde renovaciones de patios traseros hasta mantenimiento completo de terrenos comerciales."
+    },
+    "ratingSummary": {
+      "reviewCountLabel": "Basado en 212 reseñas verificadas",
+      "breakdownLabel": "Desglose de calificaciones",
+      "starsUnit": "estrellas"
+    },
+    "testimonials": {
+      "title": "Lo que dicen nuestros clientes",
+      "subtitle": "Un resumen de las conversaciones que nuestro equipo tiene después de que termina un proyecto.",
+      "items": [
+        {
+          "quote": "They transformed a muddy, unusable backyard into the space our kids actually play in now. The crew showed up on time every single day and left the site spotless.",
+          "name": "Melissa Carron",
+          "role": "Homeowner, Barrhaven",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Melissa%20Carron",
+          "rating": 5
+        },
+        {
+          "quote": "We interviewed three landscaping companies and this one was the only crew that actually listened to what we wanted instead of pushing their own design. The patio came out better than we imagined.",
+          "name": "Darren Okafor",
+          "role": "Homeowner, Kanata",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Darren%20Okafor",
+          "rating": 5
+        },
+        {
+          "quote": "Our property management company has used them for grounds maintenance across four buildings for two seasons now. Reliable, responsive, and the invoicing is always accurate.",
+          "name": "Priya Nandan",
+          "role": "Property Manager, Orleans",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Priya%20Nandan",
+          "rating": 5
+        },
+        {
+          "quote": "The retaining wall they built has held up through two brutal winters with zero shifting. Clean work, fair pricing, and they explained every step before starting.",
+          "name": "Tom Bellefeuille",
+          "role": "Homeowner, Stittsville",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Tom%20Bellefeuille",
+          "rating": 4
+        },
+        {
+          "quote": "Our front yard went from an eyesore to the nicest one on the street. Neighbours have actually stopped to ask who did the work.",
+          "name": "Angela Fiset",
+          "role": "Homeowner, Nepean",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Angela%20Fiset",
+          "rating": 5
+        },
+        {
+          "quote": "They handled a tight commercial deadline for our restaurant patio launch without cutting corners. Would hire again without hesitation.",
+          "name": "Marcus Villeneuve",
+          "role": "Restaurant Owner, Ottawa",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Marcus%20Villeneuve",
+          "rating": 5
+        }
+      ]
+    },
+    "caseStudies": {
+      "eyebrow": "Estudios de caso",
+      "title": "Dos proyectos, de principio a fin",
+      "subtitle": "Una mirada más cercana a cómo un par de proyectos recientes pasaron de la consulta inicial a un espacio exterior terminado.",
+      "beforeLabel": "Antes",
+      "afterLabel": "Después",
+      "items": [
+        {
+          "title": "Sloped backyard to a three-tier patio retreat",
+          "before": "A steep, erosion-prone slope with dead grass and no usable flat space.",
+          "after": "Three terraced levels with a stone patio, fire pit, and retaining walls built to hold the grade for decades.",
+          "result": "Completed in 11 working days, zero drainage issues through the following spring thaw.",
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/310782625083448db5ba4af53200a0c3.jpg"
+        },
+        {
+          "title": "Overgrown front yard to low-maintenance curb appeal",
+          "before": "Overgrown shrubs, a cracked walkway, and a lawn that struggled every summer.",
+          "after": "New interlock walkway, drought-tolerant native plant beds, and a re-graded lawn with an irrigation line.",
+          "result": "Homeowner reports under 30 minutes of upkeep per week during peak season.",
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/f2a7ebc4fc604805b1d29a5952578d7c.jpg"
+        }
+      ]
+    },
+    "contactCta": {
+      "title": "¿Listo para ser nuestra próxima reseña?",
+      "subtitle": "Cuéntanos sobre tu propiedad y te prepararemos un plan y una cotización clara en 48 horas.",
+      "cta": "Comienza tu proyecto"
+    }
+  },
+  "portfolio": {
+    "header": {
+      "eyebrow": "Nuestro Trabajo",
+      "title": "Paisajes diseñados para cómo los canadienses realmente viven al aire libre",
+      "subtitle": "Una mirada a proyectos recientes de patios traseros, jardines y pavimentos completados para propietarios en toda el Área de Toronto y el Sur de Ontario."
+    },
+    "filterAll": "Todos los Proyectos",
+    "empty": "No hay proyectos en esta categoría aún. Vuelve pronto.",
+    "testimonialsTitle": "Lo que dicen los propietarios después de que el equipo se va",
+    "testimonialsSubtitle": "Algunas palabras de clientes cuyos proyectos se muestran arriba.",
+    "cta": {
+      "title": "¿Tienes un proyecto como uno de estos en mente?",
+      "subtitle": "Cuéntanos sobre tu jardín y te prepararemos un plan y una cotización clara, sin presión.",
+      "button": "Comienza Tu Proyecto"
+    },
+    "projects": [
+      {
+        "title": "Maple Grove Backyard Retreat",
+        "category": "Backyard Oasis Design",
+        "description": "A fully reimagined backyard with a cedar deck, raised planting beds, and a dedicated lounge area designed around an existing maple canopy."
+      },
+      {
+        "title": "Riverside Natural Stone Patio",
+        "category": "Natural Stone Patios & Walkways",
+        "description": "Hand-laid Ontario fieldstone patio with a curved seat wall, set to handle freeze-thaw cycles without heaving or shifting."
+      },
+      {
+        "title": "Oakville Pollinator Garden",
+        "category": "Sustainable Garden Design",
+        "description": "A drought-tolerant native plant garden featuring coneflower, milkweed, and little bluestem, designed to support local pollinators year-round."
+      },
+      {
+        "title": "Muskoka Fire Pit Lounge",
+        "category": "Outdoor Living & Fire Features",
+        "description": "A sunken gravel lounge with a stone fire pit and built-in bench seating, built to extend the outdoor season into fall."
+      },
+      {
+        "title": "Forest Hill Interlocking Driveway",
+        "category": "Driveway & Retaining Walls",
+        "description": "Full driveway replacement using permeable interlocking pavers and a low retaining wall to correct a sloped front yard grade."
+      },
+      {
+        "title": "Niagara Perennial Border Refresh",
+        "category": "Seasonal Planting & Lawn Care",
+        "description": "A full-sun perennial border redesign paired with a lawn renovation program to repair compacted soil and bare patches."
+      },
+      {
+        "title": "Halton Hills Flagstone Walkway",
+        "category": "Natural Stone Patios & Walkways",
+        "description": "An irregular flagstone walkway connecting the driveway to the back garden, framed with low-growing groundcover."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "They turned a sloped, unusable backyard into the space our whole family actually spends time in. The stonework is flawless.",
+        "name": "Laura Bennett",
+        "role": "Homeowner, Oakville"
+      },
+      {
+        "quote": "Professional from the first quote to the final walkthrough. Our new driveway has held up through two winters with zero issues.",
+        "name": "Marc Tremblay",
+        "role": "Homeowner, Mississauga"
+      },
+      {
+        "quote": "The garden design team actually listened to what we wanted and brought in plants that thrive here, not just what looked good on paper.",
+        "name": "Priya Nair",
+        "role": "Homeowner, Burlington"
+      }
+    ]
+  },
+  "contact": {
+    "header": {
+      "eyebrow": "Ponte en Contacto",
+      "title": "Planifiquemos tu transformación al aire libre",
+      "subtitle": "Cuéntanos sobre tu propiedad, tus objetivos y tu cronograma. Nuestro equipo de diseño revisa cada solicitud y se comunica dentro de un día hábil con los próximos pasos."
+    },
+    "form": {
+      "title": "Solicita una Cotización Gratuita",
+      "subtitle": "Completa el formulario a continuación y un miembro de nuestro equipo se comunicará para programar tu consulta en el sitio.",
+      "nameLabel": "Nombre Completo",
+      "namePlaceholder": "Jordan Smith",
+      "emailLabel": "Correo Electrónico",
+      "emailPlaceholder": "jordan@email.com",
+      "phoneLabel": "Número de Teléfono",
+      "phonePlaceholder": "(905) 555-0132",
+      "projectTypeLabel": "Tipo de Proyecto",
+      "projectTypePlaceholder": "Selecciona un tipo de proyecto",
+      "budgetLabel": "Presupuesto Estimado",
+      "budgetPlaceholder": "Selecciona un rango de presupuesto",
+      "timelineLabel": "Cronograma Preferido",
+      "timelinePlaceholder": "Selecciona un cronograma",
+      "messageLabel": "Detalles del Proyecto",
+      "messagePlaceholder": "Describe tu jardín, tus objetivos y cualquier inspiración que tengas en mente.",
+      "submitLabel": "Enviar Solicitud",
+      "submittingLabel": "Enviando...",
+      "successMessage": "Gracias. Hemos recibido su solicitud y nos pondremos en contacto dentro de un día hábil.",
+      "errorRequired": "Este campo es obligatorio",
+      "errorEmail": "Ingrese una dirección de correo electrónico válida",
+      "projectTypes": [
+        "New Landscape Design",
+        "Lawn Care & Maintenance",
+        "Hardscaping (Patios & Walkways)",
+        "Deck & Fence Construction",
+        "Irrigation & Drainage",
+        "Other"
+      ],
+      "budgets": [
+        "Under $5,000",
+        "$5,000 - $15,000",
+        "$15,000 - $30,000",
+        "$30,000 - $60,000",
+        "$60,000+"
+      ],
+      "timelines": [
+        "As soon as possible",
+        "Within 1 month",
+        "1 to 3 months",
+        "3 to 6 months",
+        "Flexible, still planning"
+      ]
+    },
+    "info": {
+      "title": "Detalles de Contacto",
+      "phoneLabel": "Llámenos",
+      "phoneValue": "(905) 555-0199",
+      "emailLabel": "Envíenos un Correo",
+      "emailValue": "hello@greatcanadianlandscaping.ca",
+      "hoursLabel": "Horario de Oficina",
+      "hoursValue": "Lun a Vie: 7:30am a 6:00pm, Sáb: 9:00am a 2:00pm",
+      "areaLabel": "Área de Servicio",
+      "areaIntro": "Sirviendo con orgullo:",
+      "areas": [
+        "Greater Toronto Area",
+        "Hamilton",
+        "Mississauga",
+        "Oakville",
+        "Burlington",
+        "Niagara Region"
+      ]
+    },
+    "map": {
+      "badge": "Mapa de Servicio",
+      "title": "Dónde Trabajamos",
+      "subtitle": "Nuestros equipos están ubicados en el Área Metropolitana de Toronto y viajan por toda la región circundante para cada proyecto.",
+      "alt": "Vista aérea de calles de barrios suburbanos en el área de servicio de Great Canadian Landscaping"
+    },
+    "faq": {
+      "eyebrow": "Preguntas Frecuentes",
+      "title": "Respuestas antes de comunicarse",
+      "subtitle": "Algunas cosas que los propietarios suelen preguntar antes de reservar una consulta.",
+      "items": [
+        {
+          "question": "How quickly can I get a quote?",
+          "answer": "Most clients receive a response within one business day. For straightforward projects we can often provide a preliminary estimate over the phone, with a firm quote following an on-site visit."
+        },
+        {
+          "question": "Do you handle permits for larger projects?",
+          "answer": "Yes. For decks, retaining walls, and major grading work, our team prepares drawings and manages the municipal permit process on your behalf."
+        },
+        {
+          "question": "What areas do you service?",
+          "answer": "We work throughout the Greater Toronto Area, Hamilton, Mississauga, Oakville, Burlington, and the Niagara Region. Mention your city in the form and we will confirm coverage."
+        },
+        {
+          "question": "Do you offer ongoing maintenance plans?",
+          "answer": "Yes. Many clients pair a one-time install with a seasonal maintenance plan covering mowing, pruning, fertilization, and fall cleanup."
+        },
+        {
+          "question": "What if weather delays my project?",
+          "answer": "Our project schedules build in buffer time for rain and frost. If conditions push a start date, we will communicate the new timeline as soon as it changes."
+        },
+        {
+          "question": "What payment options are available?",
+          "answer": "We accept e-transfer, credit card, and financing through our partner lender for larger hardscaping and construction projects."
+        }
+      ]
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Sirviendo el Área Metropolitana de Toronto",
+      "title": "Espacios exteriores diseñados para cómo viven realmente los canadienses",
+      "subtitle": "Desde patios de piedra hasta rediseños completos de jardines, The Great Canadian Landscaping Company planifica, construye y mantiene patios que resisten cada estación.",
+      "primaryCta": "Obtener una estimación gratuita",
+      "secondaryCta": "Ver nuestro trabajo",
+      "form": {
+        "title": "Solicite su estimación gratuita",
+        "subtitle": "Cuéntenos sobre su proyecto y nos pondremos en contacto dentro de un día hábil.",
+        "nameLabel": "Nombre completo",
+        "namePlaceholder": "Jordan Lee",
+        "emailLabel": "Dirección de correo electrónico",
+        "emailPlaceholder": "jordan@email.com",
+        "phoneLabel": "Número de teléfono",
+        "phonePlaceholder": "(416) 555-0134",
+        "projectTypeLabel": "Tipo de proyecto",
+        "budgetLabel": "Rango de presupuesto",
+        "timelineLabel": "Cronograma",
+        "messageLabel": "Detalles del proyecto",
+        "messagePlaceholder": "Cuéntenos sobre su patio y qué le gustaría cambiar",
+        "selectPlaceholder": "Seleccione uno",
+        "submitLabel": "Enviar mi solicitud",
+        "successTitle": "Gracias, tu solicitud está recibida",
+        "successMessage": "Un miembro de nuestro equipo se comunicará pronto para programar tu consulta gratuita en el sitio.",
+        "errorMessage": "Por favor completa tu nombre, correo electrónico y detalles del proyecto.",
+        "budgetPlaceholder": "¿Cuál es tu presupuesto?",
+        "projectTypePlaceholder": "¿Qué necesitas construir?",
+        "submitCta": "Comenzar",
+        "timelinePlaceholder": "¿Cuándo lo necesitas?",
+        "projectTypes": [
+          "Patios & hardscaping",
+          "Garden design & planting",
+          "Lawn care & maintenance",
+          "Full yard renovation",
+          "Retaining walls",
+          "Other"
+        ],
+        "budgets": [
+          "Under $5,000",
+          "$5,000 to $15,000",
+          "$15,000 to $30,000",
+          "$30,000+",
+          "Not sure yet"
+        ],
+        "timelines": [
+          "As soon as possible",
+          "Within 1 to 3 months",
+          "This season",
+          "Next season",
+          "Just exploring"
+        ]
+      },
+      "badges": [
+        {
+          "label": "Licensed & insured"
+        },
+        {
+          "label": "Free on-site estimates"
+        },
+        {
+          "label": "Locally owned crew"
+        }
+      ]
+    },
+    "services": {
+      "eyebrow": "Qué hacemos",
+      "title": "Tres pilares de un gran espacio exterior",
+      "subtitle": "Cada proyecto comienza con una conversación sobre cómo deseas usar tu patio, luego construimos el plan alrededor de eso.",
+      "items": [
+        {
+          "title": "Hardscaping & Patios",
+          "description": "Stone patios, walkways, retaining walls and outdoor living areas built to handle Canadian freeze-thaw cycles.",
+          "cta": "Explore services"
+        },
+        {
+          "title": "Lawn Care & Maintenance",
+          "description": "Seasonal mowing, fertilization, aeration and cleanup programs that keep your property looking sharp year-round.",
+          "cta": "Explore services"
+        },
+        {
+          "title": "Custom Garden Design",
+          "description": "Planting plans built around native and climate-hardy species, tailored to your soil, light and style.",
+          "cta": "Explore services"
+        }
+      ]
+    },
+    "whyUs": {
+      "eyebrow": "Por qué nos eligen los propietarios",
+      "title": "Un equipo que trata tu propiedad como propia",
+      "description": "Somos un equipo local, no una franquicia. Cada presupuesto se realiza en persona, cada líder de cuadrilla tiene años de experiencia en el campo, y cada proyecto se limpia como si nosotros viviéramos allí.",
+      "cta": "Leer reseñas de clientes",
+      "subtitle": "Entregamos resultados que impulsan el crecimiento empresarial real.",
+      "points": [
+        {
+          "title": "In-person estimates",
+          "description": "No cookie-cutter quotes, we walk the property with you before pricing anything."
+        },
+        {
+          "title": "Fixed-price contracts",
+          "description": "The number we agree on is the number you pay, no surprise change orders."
+        },
+        {
+          "title": "Seasonal accountability",
+          "description": "We stand behind plantings and hardscaping through their first full Canadian winter."
+        },
+        {
+          "title": "One crew, start to finish",
+          "description": "The team that designs your project is the same team that builds it."
+        }
+      ]
+    },
+    "portfolio": {
+      "eyebrow": "Proyectos recientes",
+      "title": "Nuestro trabajo habla por el vecindario",
+      "subtitle": "Una muestra de patios, jardines y transformaciones completas de patios realizadas en toda el GTA.",
+      "cta": "Ver portafolio completo",
+      "items": [
+        {
+          "alt": "Stone patio in a Canadian backyard with built-in seating",
+          "category": "Hardscaping"
+        },
+        {
+          "alt": "Front yard garden bed with layered perennial planting",
+          "category": "Garden design"
+        },
+        {
+          "alt": "Natural stone retaining wall along a sloped backyard",
+          "category": "Hardscaping"
+        },
+        {
+          "alt": "Outdoor fire pit surrounded by patio seating",
+          "category": "Outdoor living"
+        },
+        {
+          "alt": "Manicured front lawn of a suburban Canadian home",
+          "category": "Lawn care"
+        },
+        {
+          "alt": "Wooden deck connected to a landscaped garden",
+          "category": "Outdoor living"
+        }
+      ]
+    },
+    "reviews": {
+      "eyebrow": "Reseñas de clientes",
+      "title": "Cómo es trabajar con nuestro equipo",
+      "subtitle": "Comentarios reales de propietarios con los que hemos trabajado en toda la región.",
+      "cta": "Leer más reseñas",
+      "items": [
+        {
+          "quote": "They walked us through every option before we signed anything and the patio has held up through two winters without a crack.",
+          "name": "Marianne T.",
+          "role": "Oakville, ON"
+        },
+        {
+          "quote": "Our front garden gets compliments from every neighbour. The design plan actually matched what got built.",
+          "name": "Dev P.",
+          "role": "Mississauga, ON"
+        },
+        {
+          "quote": "Clear pricing, showed up when they said they would, cleaned up every day. That alone put them above the other quotes we got.",
+          "name": "Colleen R.",
+          "role": "Toronto, ON"
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "Hablemos sobre tu patio",
+      "title": "Comienza con un presupuesto gratuito en el sitio",
+      "subtitle": "Recorreremos la propiedad, hablaremos sobre tus objetivos y te enviaremos un presupuesto de precio fijo, sin presión ni obligación.",
+      "panelTitle": "Listos cuando tú",
+      "panelSubtitle": "Usa el formulario anterior o envíanos tus detalles directamente y nos comunicaremos dentro de un día hábil.",
+      "primaryCta": "Solicitar un presupuesto",
+      "secondaryCta": "Ir a la página de contacto",
+      "cta": "Comienza tu proyecto",
+      "details": [
+        {
+          "label": "Phone",
+          "value": "(416) 555-0199"
+        },
+        {
+          "label": "Email",
+          "value": "hello@greatcanadianlandscaping.ca"
+        },
+        {
+          "label": "Service area",
+          "value": "Greater Toronto Area & surrounding region"
+        }
+      ]
+    },
+    "finalCta": {
+      "title": "Construyamos el patio en el que realmente quieras pasar tiempo",
+      "subtitle": "Reserva tu presupuesto gratuito hoy y obtén un plan de precio fijo antes de que comience la próxima temporada.",
+      "cta": "Contacta a nuestro equipo"
+    }
+  }
+}

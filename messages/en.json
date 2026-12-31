@@ -1,0 +1,629 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "reviews": "Reviews",
+    "contact": "Contact"
+  },
+  "cta": {
+    "primary": "Get a Free Quote"
+  },
+  "footer": {
+    "tagline": "Transforming Canadian yards into stunning outdoor living spaces",
+    "rights": "All rights reserved.",
+    "columns": {
+      "company": "Company",
+      "support": "Support"
+    },
+    "links": {
+      "services": "Services",
+      "portfolio": "Portfolio",
+      "reviews": "Reviews",
+      "contact": "Contact",
+      "privacy": "Privacy"
+    }
+  },
+  "servicesPage": {
+    "header": {
+      "breadcrumbLabel": "Breadcrumb",
+      "breadcrumbHome": "Home",
+      "breadcrumbCurrent": "Services",
+      "eyebrow": "What We Do",
+      "title": "Landscaping services built for Canadian properties",
+      "subtitle": "From first sketch to final walkthrough, our crews design, build, and maintain outdoor spaces that hold up through every season.",
+      "imageAlt": "Landscaped backyard patio with a stone pathway and garden beds"
+    },
+    "overview": {
+      "eyebrow": "Our Pillars",
+      "title": "Three disciplines, one seamless project",
+      "subtitle": "Every job draws on the same in-house team, so design, construction, and upkeep stay perfectly in sync.",
+      "items": [
+        {
+          "icon": "design",
+          "title": "Design & Planning",
+          "description": "Site assessments, 3D concepts, and material boards that turn your ideas into a buildable plan."
+        },
+        {
+          "icon": "hardscape",
+          "title": "Hardscaping & Construction",
+          "description": "Patios, retaining walls, walkways, and outdoor structures built to withstand Canadian winters."
+        },
+        {
+          "icon": "maintenance",
+          "title": "Lawn Care & Maintenance",
+          "description": "Seasonal programs that keep lawns, beds, and hardscaping looking sharp year after year."
+        }
+      ]
+    },
+    "detail": {
+      "eyebrow": "Full Service List",
+      "title": "Every offering, in detail",
+      "subtitle": "Mix and match services into a single project, or bring us in for one focused upgrade.",
+      "items": [
+        {
+          "icon": "design",
+          "title": "Landscape Design",
+          "description": "Custom concept plans tailored to your lot, climate zone, and how you actually use your yard.",
+          "features": [
+            "On-site consultation and measurements",
+            "3D renderings and material samples",
+            "Planting and drainage plans",
+            "Phased budget options"
+          ]
+        },
+        {
+          "icon": "hardscape",
+          "title": "Patios & Walkways",
+          "description": "Interlocking stone, natural flagstone, and paver surfaces designed for traffic and frost heave.",
+          "features": [
+            "Polymeric sand joint systems",
+            "Compacted gravel base engineered for freeze-thaw",
+            "Custom borders and inlay patterns",
+            "5-year workmanship warranty"
+          ]
+        },
+        {
+          "icon": "walls",
+          "title": "Retaining Walls",
+          "description": "Structural and decorative walls that manage grade changes and prevent erosion.",
+          "features": [
+            "Engineered drainage behind every wall",
+            "Segmental block, boulder, or timber options",
+            "Permit coordination where required",
+            "Built to local frost-depth code"
+          ]
+        },
+        {
+          "icon": "planting",
+          "title": "Garden & Planting",
+          "description": "Perennial beds, shrubs, and trees chosen for your soil, sun exposure, and hardiness zone.",
+          "features": [
+            "Native and low-maintenance species",
+            "Mulch and edging included",
+            "Seasonal colour rotation plans",
+            "One-year establishment guarantee"
+          ]
+        },
+        {
+          "icon": "irrigation",
+          "title": "Irrigation Systems",
+          "description": "Zoned sprinkler and drip systems that keep landscaping healthy without wasting water.",
+          "features": [
+            "Smart controllers with rain sensors",
+            "Zoned coverage for lawn vs. beds",
+            "Spring start-up and fall winterization",
+            "Leak detection checks"
+          ]
+        },
+        {
+          "icon": "maintenance",
+          "title": "Lawn Care & Maintenance",
+          "description": "Season-long programs covering mowing, fertilization, and hardscape upkeep.",
+          "features": [
+            "Weekly or bi-weekly mowing plans",
+            "Fertilization and weed control",
+            "Spring clean-up and fall leaf removal",
+            "Snow-season transition services"
+          ]
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "How It Works",
+      "title": "Our project process",
+      "subtitle": "A clear, five-step path from first call to finished yard.",
+      "items": [
+        {
+          "title": "Initial Consultation",
+          "description": "We walk the property with you, discuss goals and budget, and take measurements on the spot."
+        },
+        {
+          "title": "Design Proposal",
+          "description": "You receive a concept plan, material options, and a firm quote before anything is scheduled."
+        },
+        {
+          "title": "Material Selection",
+          "description": "Choose stone, plants, and finishes in person at our supplier showroom or from samples on-site."
+        },
+        {
+          "title": "Construction",
+          "description": "Our crew executes the plan with daily site clean-up and regular progress updates."
+        },
+        {
+          "title": "Final Walkthrough",
+          "description": "We review every detail together, hand over care instructions, and register your warranty."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to start your project?",
+      "subtitle": "Tell us about your yard and we will put together a design and quote within days.",
+      "button": "Request Your Free Quote"
+    }
+  },
+  "reviewsPage": {
+    "pageHeader": {
+      "eyebrow": "Customer reviews",
+      "title": "Homeowners across the region trust our crews",
+      "subtitle": "Real feedback from the families and property managers who have worked with The Great Canadian Landscaping Company on everything from backyard overhauls to full commercial grounds care."
+    },
+    "ratingSummary": {
+      "reviewCountLabel": "Based on 212 verified reviews",
+      "breakdownLabel": "Rating breakdown",
+      "starsUnit": "stars"
+    },
+    "testimonials": {
+      "title": "What our clients are saying",
+      "subtitle": "A snapshot of the conversations our team has after a project wraps up.",
+      "items": [
+        {
+          "quote": "They transformed a muddy, unusable backyard into the space our kids actually play in now. The crew showed up on time every single day and left the site spotless.",
+          "name": "Melissa Carron",
+          "role": "Homeowner, Barrhaven",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Melissa%20Carron",
+          "rating": 5
+        },
+        {
+          "quote": "We interviewed three landscaping companies and this one was the only crew that actually listened to what we wanted instead of pushing their own design. The patio came out better than we imagined.",
+          "name": "Darren Okafor",
+          "role": "Homeowner, Kanata",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Darren%20Okafor",
+          "rating": 5
+        },
+        {
+          "quote": "Our property management company has used them for grounds maintenance across four buildings for two seasons now. Reliable, responsive, and the invoicing is always accurate.",
+          "name": "Priya Nandan",
+          "role": "Property Manager, Orleans",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Priya%20Nandan",
+          "rating": 5
+        },
+        {
+          "quote": "The retaining wall they built has held up through two brutal winters with zero shifting. Clean work, fair pricing, and they explained every step before starting.",
+          "name": "Tom Bellefeuille",
+          "role": "Homeowner, Stittsville",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Tom%20Bellefeuille",
+          "rating": 4
+        },
+        {
+          "quote": "Our front yard went from an eyesore to the nicest one on the street. Neighbours have actually stopped to ask who did the work.",
+          "name": "Angela Fiset",
+          "role": "Homeowner, Nepean",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Angela%20Fiset",
+          "rating": 5
+        },
+        {
+          "quote": "They handled a tight commercial deadline for our restaurant patio launch without cutting corners. Would hire again without hesitation.",
+          "name": "Marcus Villeneuve",
+          "role": "Restaurant Owner, Ottawa",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Marcus%20Villeneuve",
+          "rating": 5
+        }
+      ]
+    },
+    "caseStudies": {
+      "eyebrow": "Case studies",
+      "title": "Two projects, start to finish",
+      "subtitle": "A closer look at how a couple of recent projects moved from first consultation to a finished outdoor space.",
+      "beforeLabel": "Before",
+      "afterLabel": "After",
+      "items": [
+        {
+          "title": "Sloped backyard to a three-tier patio retreat",
+          "before": "A steep, erosion-prone slope with dead grass and no usable flat space.",
+          "after": "Three terraced levels with a stone patio, fire pit, and retaining walls built to hold the grade for decades.",
+          "result": "Completed in 11 working days, zero drainage issues through the following spring thaw.",
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/310782625083448db5ba4af53200a0c3.jpg"
+        },
+        {
+          "title": "Overgrown front yard to low-maintenance curb appeal",
+          "before": "Overgrown shrubs, a cracked walkway, and a lawn that struggled every summer.",
+          "after": "New interlock walkway, drought-tolerant native plant beds, and a re-graded lawn with an irrigation line.",
+          "result": "Homeowner reports under 30 minutes of upkeep per week during peak season.",
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/f2a7ebc4fc604805b1d29a5952578d7c.jpg"
+        }
+      ]
+    },
+    "contactCta": {
+      "title": "Ready to be our next review?",
+      "subtitle": "Tell us about your property and we will put together a plan and a clear quote within 48 hours.",
+      "cta": "Start your project"
+    }
+  },
+  "portfolio": {
+    "header": {
+      "eyebrow": "Our Work",
+      "title": "Landscapes built for how Canadians actually live outside",
+      "subtitle": "A look at recent backyard, garden, and hardscape projects completed for homeowners across the Greater Toronto Area and Southern Ontario."
+    },
+    "filterAll": "All Projects",
+    "empty": "No projects in this category yet. Check back soon.",
+    "projects": [
+      {
+        "title": "Maple Grove Backyard Retreat",
+        "category": "Backyard Oasis Design",
+        "description": "A fully reimagined backyard with a cedar deck, raised planting beds, and a dedicated lounge area designed around an existing maple canopy."
+      },
+      {
+        "title": "Riverside Natural Stone Patio",
+        "category": "Natural Stone Patios & Walkways",
+        "description": "Hand-laid Ontario fieldstone patio with a curved seat wall, set to handle freeze-thaw cycles without heaving or shifting."
+      },
+      {
+        "title": "Oakville Pollinator Garden",
+        "category": "Sustainable Garden Design",
+        "description": "A drought-tolerant native plant garden featuring coneflower, milkweed, and little bluestem, designed to support local pollinators year-round."
+      },
+      {
+        "title": "Muskoka Fire Pit Lounge",
+        "category": "Outdoor Living & Fire Features",
+        "description": "A sunken gravel lounge with a stone fire pit and built-in bench seating, built to extend the outdoor season into fall."
+      },
+      {
+        "title": "Forest Hill Interlocking Driveway",
+        "category": "Driveway & Retaining Walls",
+        "description": "Full driveway replacement using permeable interlocking pavers and a low retaining wall to correct a sloped front yard grade."
+      },
+      {
+        "title": "Niagara Perennial Border Refresh",
+        "category": "Seasonal Planting & Lawn Care",
+        "description": "A full-sun perennial border redesign paired with a lawn renovation program to repair compacted soil and bare patches."
+      },
+      {
+        "title": "Halton Hills Flagstone Walkway",
+        "category": "Natural Stone Patios & Walkways",
+        "description": "An irregular flagstone walkway connecting the driveway to the back garden, framed with low-growing groundcover."
+      }
+    ],
+    "testimonialsTitle": "What homeowners say after the crew packs up",
+    "testimonialsSubtitle": "A few words from clients whose projects are featured above.",
+    "testimonials": [
+      {
+        "quote": "They turned a sloped, unusable backyard into the space our whole family actually spends time in. The stonework is flawless.",
+        "name": "Laura Bennett",
+        "role": "Homeowner, Oakville"
+      },
+      {
+        "quote": "Professional from the first quote to the final walkthrough. Our new driveway has held up through two winters with zero issues.",
+        "name": "Marc Tremblay",
+        "role": "Homeowner, Mississauga"
+      },
+      {
+        "quote": "The garden design team actually listened to what we wanted and brought in plants that thrive here, not just what looked good on paper.",
+        "name": "Priya Nair",
+        "role": "Homeowner, Burlington"
+      }
+    ],
+    "cta": {
+      "title": "Have a project like one of these in mind?",
+      "subtitle": "Tell us about your yard and we will put together a plan and a clear quote, no pressure.",
+      "button": "Start Your Project"
+    }
+  },
+  "contact": {
+    "header": {
+      "eyebrow": "Get In Touch",
+      "title": "Let's plan your outdoor transformation",
+      "subtitle": "Tell us about your property, your goals, and your timeline. Our design team reviews every request and follows up within one business day with next steps."
+    },
+    "form": {
+      "title": "Request a Free Quote",
+      "subtitle": "Fill out the form below and a member of our team will reach out to schedule your on-site consultation.",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Jordan Smith",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "jordan@email.com",
+      "phoneLabel": "Phone Number",
+      "phonePlaceholder": "(905) 555-0132",
+      "projectTypeLabel": "Project Type",
+      "projectTypePlaceholder": "Select a project type",
+      "budgetLabel": "Estimated Budget",
+      "budgetPlaceholder": "Select a budget range",
+      "timelineLabel": "Preferred Timeline",
+      "timelinePlaceholder": "Select a timeline",
+      "messageLabel": "Project Details",
+      "messagePlaceholder": "Describe your yard, your goals, and any inspiration you have in mind.",
+      "submitLabel": "Send Request",
+      "submittingLabel": "Sending...",
+      "successMessage": "Thank you. We have received your request and will be in touch within one business day.",
+      "errorRequired": "This field is required",
+      "errorEmail": "Enter a valid email address",
+      "projectTypes": [
+        "New Landscape Design",
+        "Lawn Care & Maintenance",
+        "Hardscaping (Patios & Walkways)",
+        "Deck & Fence Construction",
+        "Irrigation & Drainage",
+        "Other"
+      ],
+      "budgets": [
+        "Under $5,000",
+        "$5,000 - $15,000",
+        "$15,000 - $30,000",
+        "$30,000 - $60,000",
+        "$60,000+"
+      ],
+      "timelines": [
+        "As soon as possible",
+        "Within 1 month",
+        "1 to 3 months",
+        "3 to 6 months",
+        "Flexible, still planning"
+      ]
+    },
+    "info": {
+      "title": "Contact Details",
+      "phoneLabel": "Call Us",
+      "phoneValue": "(905) 555-0199",
+      "emailLabel": "Email Us",
+      "emailValue": "hello@greatcanadianlandscaping.ca",
+      "hoursLabel": "Office Hours",
+      "hoursValue": "Mon to Fri: 7:30am to 6:00pm, Sat: 9:00am to 2:00pm",
+      "areaLabel": "Service Area",
+      "areaIntro": "Proudly serving:",
+      "areas": [
+        "Greater Toronto Area",
+        "Hamilton",
+        "Mississauga",
+        "Oakville",
+        "Burlington",
+        "Niagara Region"
+      ]
+    },
+    "map": {
+      "badge": "Service Map",
+      "title": "Where We Work",
+      "subtitle": "Our crews are based in the Greater Toronto Area and travel throughout the surrounding region for every project.",
+      "alt": "Aerial view of suburban neighborhood streets across the Great Canadian Landscaping service area"
+    },
+    "faq": {
+      "eyebrow": "Common Questions",
+      "title": "Answers before you reach out",
+      "subtitle": "A few things homeowners often ask before booking a consultation.",
+      "items": [
+        {
+          "question": "How quickly can I get a quote?",
+          "answer": "Most clients receive a response within one business day. For straightforward projects we can often provide a preliminary estimate over the phone, with a firm quote following an on-site visit."
+        },
+        {
+          "question": "Do you handle permits for larger projects?",
+          "answer": "Yes. For decks, retaining walls, and major grading work, our team prepares drawings and manages the municipal permit process on your behalf."
+        },
+        {
+          "question": "What areas do you service?",
+          "answer": "We work throughout the Greater Toronto Area, Hamilton, Mississauga, Oakville, Burlington, and the Niagara Region. Mention your city in the form and we will confirm coverage."
+        },
+        {
+          "question": "Do you offer ongoing maintenance plans?",
+          "answer": "Yes. Many clients pair a one-time install with a seasonal maintenance plan covering mowing, pruning, fertilization, and fall cleanup."
+        },
+        {
+          "question": "What if weather delays my project?",
+          "answer": "Our project schedules build in buffer time for rain and frost. If conditions push a start date, we will communicate the new timeline as soon as it changes."
+        },
+        {
+          "question": "What payment options are available?",
+          "answer": "We accept e-transfer, credit card, and financing through our partner lender for larger hardscaping and construction projects."
+        }
+      ]
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Serving the Greater Toronto Area",
+      "title": "Outdoor spaces built for how Canadians actually live",
+      "subtitle": "From stone patios to full garden redesigns, The Great Canadian Landscaping Company plans, builds and maintains yards that hold up through every season.",
+      "primaryCta": "Get a free estimate",
+      "secondaryCta": "See our work",
+      "badges": [
+        {
+          "label": "Licensed & insured"
+        },
+        {
+          "label": "Free on-site estimates"
+        },
+        {
+          "label": "Locally owned crew"
+        }
+      ],
+      "form": {
+        "title": "Request your free estimate",
+        "subtitle": "Tell us about your project and we'll follow up within one business day.",
+        "nameLabel": "Full name",
+        "namePlaceholder": "Jordan Lee",
+        "emailLabel": "Email address",
+        "emailPlaceholder": "jordan@email.com",
+        "phoneLabel": "Phone number",
+        "phonePlaceholder": "(416) 555-0134",
+        "projectTypeLabel": "Project type",
+        "budgetLabel": "Budget range",
+        "timelineLabel": "Timeline",
+        "messageLabel": "Project details",
+        "messagePlaceholder": "Tell us about your yard and what you'd like to change",
+        "selectPlaceholder": "Select one",
+        "submitLabel": "Send my request",
+        "successTitle": "Thanks, your request is in",
+        "successMessage": "A member of our team will reach out shortly to schedule your free on-site consultation.",
+        "errorMessage": "Please fill in your name, email and project details.",
+        "projectTypes": [
+          "Patios & hardscaping",
+          "Garden design & planting",
+          "Lawn care & maintenance",
+          "Full yard renovation",
+          "Retaining walls",
+          "Other"
+        ],
+        "budgets": [
+          "Under $5,000",
+          "$5,000 to $15,000",
+          "$15,000 to $30,000",
+          "$30,000+",
+          "Not sure yet"
+        ],
+        "timelines": [
+          "As soon as possible",
+          "Within 1 to 3 months",
+          "This season",
+          "Next season",
+          "Just exploring"
+        ],
+        "budgetPlaceholder": "What's your budget?",
+        "projectTypePlaceholder": "What do you need built?",
+        "submitCta": "Get Started",
+        "timelinePlaceholder": "When do you need it?"
+      }
+    },
+    "services": {
+      "eyebrow": "What we do",
+      "title": "Three pillars of a great outdoor space",
+      "subtitle": "Every project starts with a conversation about how you want to use your yard, then we build the plan around it.",
+      "items": [
+        {
+          "title": "Hardscaping & Patios",
+          "description": "Stone patios, walkways, retaining walls and outdoor living areas built to handle Canadian freeze-thaw cycles.",
+          "cta": "Explore services"
+        },
+        {
+          "title": "Lawn Care & Maintenance",
+          "description": "Seasonal mowing, fertilization, aeration and cleanup programs that keep your property looking sharp year-round.",
+          "cta": "Explore services"
+        },
+        {
+          "title": "Custom Garden Design",
+          "description": "Planting plans built around native and climate-hardy species, tailored to your soil, light and style.",
+          "cta": "Explore services"
+        }
+      ]
+    },
+    "whyUs": {
+      "eyebrow": "Why homeowners choose us",
+      "title": "A crew that treats your property like our own",
+      "description": "We're a local team, not a franchise. Every estimate is done in person, every crew lead has years of field experience, and every project is cleaned up like we're the ones living there.",
+      "points": [
+        {
+          "title": "In-person estimates",
+          "description": "No cookie-cutter quotes, we walk the property with you before pricing anything."
+        },
+        {
+          "title": "Fixed-price contracts",
+          "description": "The number we agree on is the number you pay, no surprise change orders."
+        },
+        {
+          "title": "Seasonal accountability",
+          "description": "We stand behind plantings and hardscaping through their first full Canadian winter."
+        },
+        {
+          "title": "One crew, start to finish",
+          "description": "The team that designs your project is the same team that builds it."
+        }
+      ],
+      "cta": "Read client reviews",
+      "subtitle": "We deliver results that drive real business growth."
+    },
+    "portfolio": {
+      "eyebrow": "Recent projects",
+      "title": "Our work speaks for the neighbourhood",
+      "subtitle": "A sample of patios, gardens and full yard transformations completed across the GTA.",
+      "cta": "View full portfolio",
+      "items": [
+        {
+          "alt": "Stone patio in a Canadian backyard with built-in seating",
+          "category": "Hardscaping"
+        },
+        {
+          "alt": "Front yard garden bed with layered perennial planting",
+          "category": "Garden design"
+        },
+        {
+          "alt": "Natural stone retaining wall along a sloped backyard",
+          "category": "Hardscaping"
+        },
+        {
+          "alt": "Outdoor fire pit surrounded by patio seating",
+          "category": "Outdoor living"
+        },
+        {
+          "alt": "Manicured front lawn of a suburban Canadian home",
+          "category": "Lawn care"
+        },
+        {
+          "alt": "Wooden deck connected to a landscaped garden",
+          "category": "Outdoor living"
+        }
+      ]
+    },
+    "reviews": {
+      "eyebrow": "Client reviews",
+      "title": "What it's like to work with our crew",
+      "subtitle": "Real feedback from homeowners we've worked with across the region.",
+      "cta": "Read more reviews",
+      "items": [
+        {
+          "quote": "They walked us through every option before we signed anything and the patio has held up through two winters without a crack.",
+          "name": "Marianne T.",
+          "role": "Oakville, ON"
+        },
+        {
+          "quote": "Our front garden gets compliments from every neighbour. The design plan actually matched what got built.",
+          "name": "Dev P.",
+          "role": "Mississauga, ON"
+        },
+        {
+          "quote": "Clear pricing, showed up when they said they would, cleaned up every day. That alone put them above the other quotes we got.",
+          "name": "Colleen R.",
+          "role": "Toronto, ON"
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "Let's talk about your yard",
+      "title": "Start with a free on-site estimate",
+      "subtitle": "We'll walk the property, talk through your goals, and send over a fixed-price quote, no pressure and no obligation.",
+      "panelTitle": "Ready when you are",
+      "panelSubtitle": "Use the form above or send us your details directly and we'll get back to you within one business day.",
+      "primaryCta": "Request an estimate",
+      "secondaryCta": "Go to contact page",
+      "details": [
+        {
+          "label": "Phone",
+          "value": "(416) 555-0199"
+        },
+        {
+          "label": "Email",
+          "value": "hello@greatcanadianlandscaping.ca"
+        },
+        {
+          "label": "Service area",
+          "value": "Greater Toronto Area & surrounding region"
+        }
+      ],
+      "cta": "Start Your Project"
+    },
+    "finalCta": {
+      "title": "Let's build the yard you actually want to spend time in",
+      "subtitle": "Book your free estimate today and get a fixed-price plan before the next season starts.",
+      "cta": "Contact our team"
+    }
+  }
+}
